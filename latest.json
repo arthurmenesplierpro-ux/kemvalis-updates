@@ -1,11 +1,21 @@
 {
-  "version": "0.12.0",
+  "version": "0.13.0",
   "date": "2026-12-15",
   "downloads": {
-    "windows": "https://github.com/arthurmenesplierpro-ux/kemvalis-updates/releases/download/v0.12.0/Kemvalis-0.12.0-installation.exe",
-    "android": "https://github.com/arthurmenesplierpro-ux/kemvalis-updates/releases/download/v0.12.0/Kemvalis-0.12.0-android.apk"
+    "windows": "https://github.com/arthurmenesplierpro-ux/kemvalis-updates/releases/download/v0.13.0/Kemvalis-0.13.0-installation.exe",
+    "android": "https://github.com/arthurmenesplierpro-ux/kemvalis-updates/releases/download/v0.13.0/Kemvalis-0.13.0-android.apk"
   },
   "releases": [
+    {
+      "version": "0.13.0",
+      "date": "2026-12-15",
+      "notes": [
+        "Renouvellement de la licence sans rien recréer : l'administrateur importe le nouveau fichier de licence, vérifié puis enregistré dans l'inventaire pour tous les utilisateurs.",
+        "Rappel discret 45 jours avant la fin de la licence, puis 30 jours de tolérance après l'expiration avec tout l'accès. Ensuite, consultation seule jusqu'au renouvellement : aucune donnée n'est bloquée ni perdue.",
+        "Fenêtre « Licence » (clic sur le nom de l'entreprise, en haut à gauche) : date de fin, n° de licence, utilisateurs."
+      ],
+      "technique": true
+    },
     {
       "version": "0.12.0",
       "date": "2026-12-15",
