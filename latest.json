@@ -1,0 +1,52 @@
+{
+  "version": "0.6.1",
+  "date": "2026-12-15",
+  "downloads": {
+    "windows": "https://github.com/arthurmenesplierpro-ux/kemvalis-updates/releases/download/v0.6.1/Kemvalis-0.6.1-installation.exe",
+    "android": "https://github.com/arthurmenesplierpro-ux/kemvalis-updates/releases/download/v0.6.1/Kemvalis-0.6.1-android.apk"
+  },
+  "releases": [
+    {
+      "version": "0.6.1",
+      "date": "2026-12-15",
+      "notes": [
+        "Les nouvelles versions sont désormais annoncées directement dans l'application."
+      ],
+      "technique": true
+    },
+    {
+      "version": "0.6.0",
+      "date": "2026-12-15",
+      "notes": [
+        "Plan d'actions en roue PDCA : Planifier, Réaliser, Vérifier, Agir, avec relance d'un cycle si l'action n'est pas efficace.",
+        "Nouveau tableau du plan d'actions : source, qualification, norme, action curative, analyse des causes, priorité, critère et efficacité, règle vitale, danger DUERP.",
+        "Export Excel du plan d'actions au même format."
+      ],
+      "technique": true
+    },
+    {
+      "version": "0.5.0",
+      "date": "2026-12-15",
+      "notes": [
+        "Notification discrète quand une nouvelle version est disponible."
+      ],
+      "technique": true
+    },
+    {
+      "version": "0.4.1",
+      "date": "2026-12-15",
+      "notes": [
+        "Import d'un fichier SEIRICH (.ser) directement dans l'inventaire ouvert, sans doublons."
+      ],
+      "technique": false
+    },
+    {
+      "version": "0.4.0",
+      "date": "2026-12-15",
+      "notes": [
+        "Activation par fichier de licence et accès support autorisé par l'entreprise."
+      ],
+      "technique": true
+    }
+  ]
+}
