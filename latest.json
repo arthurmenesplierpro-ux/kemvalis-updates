@@ -1,11 +1,19 @@
 {
-  "version": "0.15.0",
+  "version": "0.16.0",
   "date": "2026-12-15",
   "downloads": {
-    "windows": "https://github.com/arthurmenesplierpro-ux/kemvalis-updates/releases/download/v0.15.0/Kemvalis-0.15.0-installation.exe",
-    "android": "https://github.com/arthurmenesplierpro-ux/kemvalis-updates/releases/download/v0.15.0/Kemvalis-0.15.0-android.apk"
+    "windows": "https://github.com/arthurmenesplierpro-ux/kemvalis-updates/releases/download/v0.16.0/Kemvalis-0.16.0-installation.exe",
+    "android": "https://github.com/arthurmenesplierpro-ux/kemvalis-updates/releases/download/v0.16.0/Kemvalis-0.16.0-android.apk"
   },
   "releases": [
+    {
+      "version": "0.16.0",
+      "date": "2026-12-15",
+      "notes": [
+        "Visite guidée à la première ouverture d'un inventaire : en 11 étapes, Kemvalis montre chaque écran et ce qu'il permet, puis propose par où commencer. À revoir à tout moment avec « Visite guidée » dans le menu."
+      ],
+      "technique": false
+    },
     {
       "version": "0.15.0",
       "date": "2026-12-15",
@@ -179,14 +187,6 @@
         "Import d'un fichier SEIRICH (.ser) directement dans l'inventaire ouvert, sans doublons."
       ],
       "technique": false
-    },
-    {
-      "version": "0.4.0",
-      "date": "2026-12-15",
-      "notes": [
-        "Activation par fichier de licence et accès support autorisé par l'entreprise."
-      ],
-      "technique": true
     }
   ]
 }
