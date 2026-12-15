@@ -1,11 +1,19 @@
 {
-  "version": "0.14.0",
+  "version": "0.14.1",
   "date": "2026-12-15",
   "downloads": {
-    "windows": "https://github.com/arthurmenesplierpro-ux/kemvalis-updates/releases/download/v0.14.0/Kemvalis-0.14.0-installation.exe",
-    "android": "https://github.com/arthurmenesplierpro-ux/kemvalis-updates/releases/download/v0.14.0/Kemvalis-0.14.0-android.apk"
+    "windows": "https://github.com/arthurmenesplierpro-ux/kemvalis-updates/releases/download/v0.14.1/Kemvalis-0.14.1-installation.exe",
+    "android": "https://github.com/arthurmenesplierpro-ux/kemvalis-updates/releases/download/v0.14.1/Kemvalis-0.14.1-android.apk"
   },
   "releases": [
+    {
+      "version": "0.14.1",
+      "date": "2026-12-15",
+      "notes": [
+        "Le numéro de version est affiché en bas à droite de l'écran d'accueil."
+      ],
+      "technique": false
+    },
     {
       "version": "0.14.0",
       "date": "2026-12-15",
