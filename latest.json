@@ -1,11 +1,19 @@
 {
-  "version": "0.16.2",
+  "version": "0.16.3",
   "date": "2026-12-16",
   "downloads": {
-    "windows": "https://github.com/arthurmenesplierpro-ux/kemvalis-updates/releases/download/v0.16.2/Kemvalis-0.16.2-installation.exe",
-    "android": "https://github.com/arthurmenesplierpro-ux/kemvalis-updates/releases/download/v0.16.2/Kemvalis-0.16.2-android.apk"
+    "windows": "https://github.com/arthurmenesplierpro-ux/kemvalis-updates/releases/download/v0.16.3/Kemvalis-0.16.3-installation.exe",
+    "android": "https://github.com/arthurmenesplierpro-ux/kemvalis-updates/releases/download/v0.16.3/Kemvalis-0.16.3-android.apk"
   },
   "releases": [
+    {
+      "version": "0.16.3",
+      "date": "2026-12-16",
+      "notes": [
+        "Plan d'actions : l'efficacité est affichée avec des icônes dessinées (vert, orange, rouge) ; dans l'export Excel, la case Efficacité est colorée."
+      ],
+      "technique": false
+    },
     {
       "version": "0.16.2",
       "date": "2026-12-16",
@@ -175,16 +183,6 @@
       "date": "2026-12-15",
       "notes": [
         "Les nouvelles versions sont désormais annoncées directement dans l'application."
-      ],
-      "technique": true
-    },
-    {
-      "version": "0.6.0",
-      "date": "2026-12-15",
-      "notes": [
-        "Plan d'actions en roue PDCA : Planifier, Réaliser, Vérifier, Agir, avec relance d'un cycle si l'action n'est pas efficace.",
-        "Nouveau tableau du plan d'actions : source, qualification, norme, action curative, analyse des causes, priorité, critère et efficacité, règle vitale, danger DUERP.",
-        "Export Excel du plan d'actions au même format."
       ],
       "technique": true
     }
