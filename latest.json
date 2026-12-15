@@ -1,11 +1,22 @@
 {
-  "version": "0.9.0",
+  "version": "0.10.0",
   "date": "2026-12-15",
   "downloads": {
-    "windows": "https://github.com/arthurmenesplierpro-ux/kemvalis-updates/releases/download/v0.9.0/Kemvalis-0.9.0-installation.exe",
-    "android": "https://github.com/arthurmenesplierpro-ux/kemvalis-updates/releases/download/v0.9.0/Kemvalis-0.9.0-android.apk"
+    "windows": "https://github.com/arthurmenesplierpro-ux/kemvalis-updates/releases/download/v0.10.0/Kemvalis-0.10.0-installation.exe",
+    "android": "https://github.com/arthurmenesplierpro-ux/kemvalis-updates/releases/download/v0.10.0/Kemvalis-0.10.0-android.apk"
   },
   "releases": [
+    {
+      "version": "0.10.0",
+      "date": "2026-12-15",
+      "notes": [
+        "Tableau de bord : liste « À faire » (actions en retard, FDS à renouveler, produits à vérifier, tâches à compléter…), chaque ligne ouvre directement le bon écran.",
+        "Annuler et rétablir : Ctrl+Z et Ctrl+Y sur toutes les modifications.",
+        "Recherche globale : Ctrl+K pour trouver un produit, un n° CAS, une tâche, un poste ou une action.",
+        "Nouveau filtre « Sans tâche » dans l'inventaire."
+      ],
+      "technique": false
+    },
     {
       "version": "0.9.0",
       "date": "2026-12-15",
