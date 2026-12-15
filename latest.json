@@ -1,11 +1,21 @@
 {
-  "version": "0.8.0",
+  "version": "0.9.0",
   "date": "2026-12-15",
   "downloads": {
-    "windows": "https://github.com/arthurmenesplierpro-ux/kemvalis-updates/releases/download/v0.8.0/Kemvalis-0.8.0-installation.exe",
-    "android": "https://github.com/arthurmenesplierpro-ux/kemvalis-updates/releases/download/v0.8.0/Kemvalis-0.8.0-android.apk"
+    "windows": "https://github.com/arthurmenesplierpro-ux/kemvalis-updates/releases/download/v0.9.0/Kemvalis-0.9.0-installation.exe",
+    "android": "https://github.com/arthurmenesplierpro-ux/kemvalis-updates/releases/download/v0.9.0/Kemvalis-0.9.0-android.apk"
   },
   "releases": [
+    {
+      "version": "0.9.0",
+      "date": "2026-12-15",
+      "notes": [
+        "Évaluation des tâches par questions simples (« Comment le produit est-il utilisé ? », « Y a-t-il une aspiration ? »…), une à la fois, avec la progression.",
+        "Les questions s'adaptent : pas de question incendie si aucun produit n'est inflammable, pas de question gants si le salarié ne touche jamais le produit.",
+        "Vue experte disponible pour voir les classes de calcul."
+      ],
+      "technique": false
+    },
     {
       "version": "0.8.0",
       "date": "2026-12-15",
