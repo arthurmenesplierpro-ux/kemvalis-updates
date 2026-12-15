@@ -1,11 +1,22 @@
 {
-  "version": "0.6.1",
+  "version": "0.7.0",
   "date": "2026-12-15",
   "downloads": {
-    "windows": "https://github.com/arthurmenesplierpro-ux/kemvalis-updates/releases/download/v0.6.1/Kemvalis-0.6.1-installation.exe",
-    "android": "https://github.com/arthurmenesplierpro-ux/kemvalis-updates/releases/download/v0.6.1/Kemvalis-0.6.1-android.apk"
+    "windows": "https://github.com/arthurmenesplierpro-ux/kemvalis-updates/releases/download/v0.7.0/Kemvalis-0.7.0-installation.exe",
+    "android": "https://github.com/arthurmenesplierpro-ux/kemvalis-updates/releases/download/v0.7.0/Kemvalis-0.7.0-android.apk"
   },
   "releases": [
+    {
+      "version": "0.7.0",
+      "date": "2026-12-15",
+      "notes": [
+        "Arborescence Établissement › Unité de travail › Poste de travail › Tâche : chaque tâche est rattachée à un poste.",
+        "Chaque tâche affiche son risque brut (sans protection) et son risque résiduel (avec protections collectives et EPI).",
+        "Les inventaires existants et les imports SEIRICH sont remis automatiquement dans cette arborescence.",
+        "Export Excel des évaluations avec unité, poste, brut et résiduel."
+      ],
+      "technique": true
+    },
     {
       "version": "0.6.1",
       "date": "2026-12-15",
