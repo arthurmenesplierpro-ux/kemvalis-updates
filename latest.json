@@ -1,11 +1,21 @@
 {
-  "version": "0.7.0",
+  "version": "0.7.1",
   "date": "2026-12-15",
   "downloads": {
-    "windows": "https://github.com/arthurmenesplierpro-ux/kemvalis-updates/releases/download/v0.7.0/Kemvalis-0.7.0-installation.exe",
-    "android": "https://github.com/arthurmenesplierpro-ux/kemvalis-updates/releases/download/v0.7.0/Kemvalis-0.7.0-android.apk"
+    "windows": "https://github.com/arthurmenesplierpro-ux/kemvalis-updates/releases/download/v0.7.1/Kemvalis-0.7.1-installation.exe",
+    "android": "https://github.com/arthurmenesplierpro-ux/kemvalis-updates/releases/download/v0.7.1/Kemvalis-0.7.1-android.apk"
   },
   "releases": [
+    {
+      "version": "0.7.1",
+      "date": "2026-12-15",
+      "notes": [
+        "Notice de poste : une notice par poste de travail qui réunit toutes ses tâches, leurs produits, le risque brut et résiduel, les EPI et les consignes.",
+        "Bouton « Notice du poste » dans l'inventaire (poste sélectionné) et dans l'évaluation des tâches.",
+        "Les actions proposées ne sont plus en double."
+      ],
+      "technique": false
+    },
     {
       "version": "0.7.0",
       "date": "2026-12-15",
