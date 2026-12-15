@@ -1,11 +1,19 @@
 {
-  "version": "0.7.1",
+  "version": "0.7.2",
   "date": "2026-12-15",
   "downloads": {
-    "windows": "https://github.com/arthurmenesplierpro-ux/kemvalis-updates/releases/download/v0.7.1/Kemvalis-0.7.1-installation.exe",
-    "android": "https://github.com/arthurmenesplierpro-ux/kemvalis-updates/releases/download/v0.7.1/Kemvalis-0.7.1-android.apk"
+    "windows": "https://github.com/arthurmenesplierpro-ux/kemvalis-updates/releases/download/v0.7.2/Kemvalis-0.7.2-installation.exe",
+    "android": "https://github.com/arthurmenesplierpro-ux/kemvalis-updates/releases/download/v0.7.2/Kemvalis-0.7.2-android.apk"
   },
   "releases": [
+    {
+      "version": "0.7.2",
+      "date": "2026-12-15",
+      "notes": [
+        "Notice du poste allégée : sans niveaux de risque ni mention réglementaire, centrée sur les consignes utiles à l'opérateur."
+      ],
+      "technique": false
+    },
     {
       "version": "0.7.1",
       "date": "2026-12-15",
