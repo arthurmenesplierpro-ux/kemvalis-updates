@@ -1,11 +1,21 @@
 {
-  "version": "0.7.3",
+  "version": "0.7.4",
   "date": "2026-12-15",
   "downloads": {
-    "windows": "https://github.com/arthurmenesplierpro-ux/kemvalis-updates/releases/download/v0.7.3/Kemvalis-0.7.3-installation.exe",
-    "android": "https://github.com/arthurmenesplierpro-ux/kemvalis-updates/releases/download/v0.7.3/Kemvalis-0.7.3-android.apk"
+    "windows": "https://github.com/arthurmenesplierpro-ux/kemvalis-updates/releases/download/v0.7.4/Kemvalis-0.7.4-installation.exe",
+    "android": "https://github.com/arthurmenesplierpro-ux/kemvalis-updates/releases/download/v0.7.4/Kemvalis-0.7.4-android.apk"
   },
   "releases": [
+    {
+      "version": "0.7.4",
+      "date": "2026-12-15",
+      "notes": [
+        "Requalification des actions reprises de SEIRICH : regroupées par modèle d'action, un seul intitulé à saisir par groupe, ou archivage en un clic.",
+        "Actions proposées regroupées par poste et par type de mesure, avec « Tout ajouter ».",
+        "Cotation : H290, H304 et EUH202 ne comptent plus dans le niveau de danger, comme dans SEIRICH."
+      ],
+      "technique": false
+    },
     {
       "version": "0.7.3",
       "date": "2026-12-15",
