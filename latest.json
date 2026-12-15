@@ -1,11 +1,19 @@
 {
-  "version": "0.13.0",
+  "version": "0.14.0",
   "date": "2026-12-15",
   "downloads": {
-    "windows": "https://github.com/arthurmenesplierpro-ux/kemvalis-updates/releases/download/v0.13.0/Kemvalis-0.13.0-installation.exe",
-    "android": "https://github.com/arthurmenesplierpro-ux/kemvalis-updates/releases/download/v0.13.0/Kemvalis-0.13.0-android.apk"
+    "windows": "https://github.com/arthurmenesplierpro-ux/kemvalis-updates/releases/download/v0.14.0/Kemvalis-0.14.0-installation.exe",
+    "android": "https://github.com/arthurmenesplierpro-ux/kemvalis-updates/releases/download/v0.14.0/Kemvalis-0.14.0-android.apk"
   },
   "releases": [
+    {
+      "version": "0.14.0",
+      "date": "2026-12-15",
+      "notes": [
+        "Windows : mise à jour en un clic. « Mettre à jour » télécharge la nouvelle version en arrière-plan pendant que vous travaillez, puis « Redémarrer maintenant » l'installe en quelques secondes (votre fichier est enregistré avant). Sinon, elle s'installe toute seule à la fermeture."
+      ],
+      "technique": true
+    },
     {
       "version": "0.13.0",
       "date": "2026-12-15",
