@@ -1,11 +1,21 @@
 {
-  "version": "0.7.5",
+  "version": "0.8.0",
   "date": "2026-12-15",
   "downloads": {
-    "windows": "https://github.com/arthurmenesplierpro-ux/kemvalis-updates/releases/download/v0.7.5/Kemvalis-0.7.5-installation.exe",
-    "android": "https://github.com/arthurmenesplierpro-ux/kemvalis-updates/releases/download/v0.7.5/Kemvalis-0.7.5-android.apk"
+    "windows": "https://github.com/arthurmenesplierpro-ux/kemvalis-updates/releases/download/v0.8.0/Kemvalis-0.8.0-installation.exe",
+    "android": "https://github.com/arthurmenesplierpro-ux/kemvalis-updates/releases/download/v0.8.0/Kemvalis-0.8.0-android.apk"
   },
   "releases": [
+    {
+      "version": "0.8.0",
+      "date": "2026-12-15",
+      "notes": [
+        "Création des produits à partir des FDS : glissez toutes vos FDS (PDF) ou un dossier entier, chaque FDS devient un produit complet.",
+        "Seuls les champs que Kemvalis n'a pas pu lire avec certitude sont à vérifier, surlignés en orange, avec un bouton « C'est vérifié ».",
+        "Meilleure lecture du fournisseur et de la date des FDS."
+      ],
+      "technique": false
+    },
     {
       "version": "0.7.5",
       "date": "2026-12-15",
