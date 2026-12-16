@@ -1,11 +1,17 @@
 {
-  "version": "0.17.3",
+  "version": "0.17.4",
   "date": "2026-12-16",
   "downloads": {
-    "windows": "https://github.com/arthurmenesplierpro-ux/kemvalis-updates/releases/download/v0.17.3/Kemvalis-0.17.3-installation.exe",
-    "android": "https://github.com/arthurmenesplierpro-ux/kemvalis-updates/releases/download/v0.17.3/Kemvalis-0.17.3-android.apk"
+    "windows": "https://github.com/arthurmenesplierpro-ux/kemvalis-updates/releases/download/v0.17.4/Kemvalis-0.17.4-installation.exe",
+    "android": "https://github.com/arthurmenesplierpro-ux/kemvalis-updates/releases/download/v0.17.4/Kemvalis-0.17.4-android.apk"
   },
   "releases": [
+    {
+      "version": "0.17.4",
+      "date": "2026-12-16",
+      "notes": [],
+      "technique": true
+    },
     {
       "version": "0.17.3",
       "date": "2026-12-16",
@@ -169,14 +175,6 @@
       "notes": [
         "Notice du poste allégée et pleine page A4, avec de grands pictogrammes d'EPI.",
         "EPI obligatoires sur tout le site, dans une unité ou à un poste (chaussures, bouchons d'oreille, lunettes…) sans passer par les tâches : ils s'affichent sur toutes les notices concernées."
-      ],
-      "technique": false
-    },
-    {
-      "version": "0.7.2",
-      "date": "2026-12-15",
-      "notes": [
-        "Notice du poste allégée : sans niveaux de risque ni mention réglementaire, centrée sur les consignes utiles à l'opérateur."
       ],
       "technique": false
     }
