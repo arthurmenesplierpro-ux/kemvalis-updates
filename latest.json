@@ -1,11 +1,22 @@
 {
-  "version": "0.16.3",
+  "version": "0.17.0",
   "date": "2026-12-16",
   "downloads": {
-    "windows": "https://github.com/arthurmenesplierpro-ux/kemvalis-updates/releases/download/v0.16.3/Kemvalis-0.16.3-installation.exe",
-    "android": "https://github.com/arthurmenesplierpro-ux/kemvalis-updates/releases/download/v0.16.3/Kemvalis-0.16.3-android.apk"
+    "windows": "https://github.com/arthurmenesplierpro-ux/kemvalis-updates/releases/download/v0.17.0/Kemvalis-0.17.0-installation.exe",
+    "android": "https://github.com/arthurmenesplierpro-ux/kemvalis-updates/releases/download/v0.17.0/Kemvalis-0.17.0-android.apk"
   },
   "releases": [
+    {
+      "version": "0.17.0",
+      "date": "2026-12-16",
+      "notes": [
+        "Travail à plusieurs sur un même inventaire : si quelqu'un le modifie déjà, les autres postes l'ouvrent en lecture seule (consultation, impression, export), puis peuvent le modifier dès qu'il est fermé (« Vérifier à nouveau »).",
+        "Nouvelle rubrique « À propos et mentions » : contrat de licence, conditions de vente, politique de confidentialité, accord de sous-traitance, licences des composants tiers.",
+        "Le contrat de licence est accepté à la création de l'inventaire (une fois, par l'administrateur, pour les inventaires existants).",
+        "Rappel « outil d'aide à l'évaluation » sur le rapport, les notices de poste et les exports Excel."
+      ],
+      "technique": true
+    },
     {
       "version": "0.16.3",
       "date": "2026-12-16",
@@ -175,14 +186,6 @@
         "Chaque tâche affiche son risque brut (sans protection) et son risque résiduel (avec protections collectives et EPI).",
         "Les inventaires existants et les imports SEIRICH sont remis automatiquement dans cette arborescence.",
         "Export Excel des évaluations avec unité, poste, brut et résiduel."
-      ],
-      "technique": true
-    },
-    {
-      "version": "0.6.1",
-      "date": "2026-12-15",
-      "notes": [
-        "Les nouvelles versions sont désormais annoncées directement dans l'application."
       ],
       "technique": true
     }
