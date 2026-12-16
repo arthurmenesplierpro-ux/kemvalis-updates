@@ -1,11 +1,19 @@
 {
-  "version": "0.17.4",
+  "version": "0.17.5",
   "date": "2026-12-16",
   "downloads": {
-    "windows": "https://github.com/arthurmenesplierpro-ux/kemvalis-updates/releases/download/v0.17.4/Kemvalis-0.17.4-installation.exe",
-    "android": "https://github.com/arthurmenesplierpro-ux/kemvalis-updates/releases/download/v0.17.4/Kemvalis-0.17.4-android.apk"
+    "windows": "https://github.com/arthurmenesplierpro-ux/kemvalis-updates/releases/download/v0.17.5/Kemvalis-0.17.5-installation.exe",
+    "android": "https://github.com/arthurmenesplierpro-ux/kemvalis-updates/releases/download/v0.17.5/Kemvalis-0.17.5-android.apk"
   },
   "releases": [
+    {
+      "version": "0.17.5",
+      "date": "2026-12-16",
+      "notes": [
+        "Sauvegardes automatiques : une copie de l'inventaire est faite sur ce poste à chaque ouverture et toutes les 30 minutes. En cas de problème, « Restaurer une sauvegarde automatique » sur l'écran d'accueil."
+      ],
+      "technique": false
+    },
     {
       "version": "0.17.4",
       "date": "2026-12-16",
@@ -166,15 +174,6 @@
         "Requalification des actions reprises de SEIRICH : regroupées par modèle d'action, un seul intitulé à saisir par groupe, ou archivage en un clic.",
         "Actions proposées regroupées par poste et par type de mesure, avec « Tout ajouter ».",
         "Cotation : H290, H304 et EUH202 ne comptent plus dans le niveau de danger, comme dans SEIRICH."
-      ],
-      "technique": false
-    },
-    {
-      "version": "0.7.3",
-      "date": "2026-12-15",
-      "notes": [
-        "Notice du poste allégée et pleine page A4, avec de grands pictogrammes d'EPI.",
-        "EPI obligatoires sur tout le site, dans une unité ou à un poste (chaussures, bouchons d'oreille, lunettes…) sans passer par les tâches : ils s'affichent sur toutes les notices concernées."
       ],
       "technique": false
     }
