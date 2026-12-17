@@ -1,11 +1,19 @@
 {
-  "version": "0.17.6",
-  "date": "2026-12-16",
+  "version": "0.17.7",
+  "date": "2026-12-17",
   "downloads": {
-    "windows": "https://github.com/arthurmenesplierpro-ux/kemvalis-updates/releases/download/v0.17.6/Kemvalis-0.17.6-installation.exe",
-    "android": "https://github.com/arthurmenesplierpro-ux/kemvalis-updates/releases/download/v0.17.6/Kemvalis-0.17.6-android.apk"
+    "windows": "https://github.com/arthurmenesplierpro-ux/kemvalis-updates/releases/download/v0.17.7/Kemvalis-0.17.7-installation.exe",
+    "android": "https://github.com/arthurmenesplierpro-ux/kemvalis-updates/releases/download/v0.17.7/Kemvalis-0.17.7-android.apk"
   },
   "releases": [
+    {
+      "version": "0.17.7",
+      "date": "2026-12-17",
+      "notes": [
+        "Les licences achetées sur kemvalis.fr sont reconnues et se renouvellent automatiquement."
+      ],
+      "technique": true
+    },
     {
       "version": "0.17.6",
       "date": "2026-12-16",
@@ -162,14 +170,6 @@
         "Création des produits à partir des FDS : glissez toutes vos FDS (PDF) ou un dossier entier, chaque FDS devient un produit complet.",
         "Seuls les champs que Kemvalis n'a pas pu lire avec certitude sont à vérifier, surlignés en orange, avec un bouton « C'est vérifié ».",
         "Meilleure lecture du fournisseur et de la date des FDS."
-      ],
-      "technique": false
-    },
-    {
-      "version": "0.7.5",
-      "date": "2026-12-15",
-      "notes": [
-        "Les actions SEIRICH sans intitulé ne sont plus reprises : Kemvalis propose à la place ses propres actions, expliquées et rangées par poste."
       ],
       "technique": false
     }
